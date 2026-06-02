@@ -1,0 +1,33 @@
+# Claude Code / agent artifacts
+.claude/
+.claude-*
+CLAUDE.md
+.anthropic/
+.cursor/
+.aider*
+.continue/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Test artifacts — keep sample EPUBs/DOCX out of the repo
+*.epub
+*.docx
+*.pdf
+test-output/
